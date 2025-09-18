@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 export function Header() {
   return (
     <header className="border-b bg-white">
-      <div className="container mx-auto px-4 py-4">
+      <div className="mx-auto px-10 py-4">
         <div className="flex items-center justify-between">
           <Link href="/" className="text-2xl font-bold text-gray-900">
             EphemNote

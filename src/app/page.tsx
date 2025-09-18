@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 
 export default function HomePage() {
   return (
-    <div className="container mx-auto px-4 py-16">
+    <div className="mx-auto px-4 py-16">
       <div className="max-w-4xl mx-auto text-center">
         <h1 className="text-4xl font-bold text-gray-900 mb-6">EphemNote</h1>
         <p className="text-xl text-gray-600 mb-8">일회성 글 공유 서비스</p>
